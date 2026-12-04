@@ -1,104 +1,27 @@
 # 👨🏻‍💻 Douglas Valentim Barboza
 
-### Desenvolvedor em formação | Tecnologia e Desenvolvimento de Sistemas
+**Desenvolvedor em formação**
 
-Olá! Meu nome é **Douglas Valentim Barboza**, sou estudante e entusiasta da tecnologia, com interesse em desenvolvimento de sistemas, aplicações web e criação de soluções digitais.
+Me chamo Douglas Valentim Barboza, sou estudante de tecnologia e tenho interesse em desenvolvimento de sistemas, aplicações web e inteligência artificial. Minha jornada na tecnologia inclui experiências em projetos educacionais, desenvolvimento de soluções digitais e participação em programas como o ColAI, em parceria com a Gerando Falcões e a Microsoft, e o New Thinkers, da Squadra Digital. Também desenvolvi o Mindly, um projeto pessoal de apoio emocional preventivo, utilizando ferramentas de desenvolvimento e inteligência artificial. Estou sempre buscando aprender, evoluir e transformar ideias em soluções tecnológicas.
 
-Minha jornada na tecnologia começou por meio de projetos educacionais e experiências práticas, nas quais tive a oportunidade de trabalhar com desenvolvimento, lógica de programação, design, levantamento de requisitos e qualidade de software.
-
-Participei de iniciativas como o **ColAI**, em parceria com a Gerando Falcões e a Microsoft, e do programa **New Thinkers**, da Squadra Digital, onde desenvolvi habilidades técnicas e trabalhei em projetos colaborativos.
-
-Também desenvolvi o **Mindly**, um projeto pessoal que surgiu da vontade de transformar ideias em soluções reais, explorando ferramentas de desenvolvimento, inteligência artificial e integração de serviços.
-
-Estou sempre buscando aprender, desenvolver minhas habilidades e transformar conhecimentos em projetos que possam gerar impacto positivo.
+\<p align="left">     \<a href="[https://www.linkedin.com/in/douglas-valentim-6a616b409](https://www.linkedin.com/in/douglas-valentim-6a616b409)">         \<img              alt="LinkedIn"              title="Meu LinkedIn"              src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"         />     \</a>     \<a href="mailto\:SEU_EMAIL">         \<img              alt="E-mail"              title="Entre em contato comigo"              src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"         />     \</a>     \<a href="[https://github.com/douglasbarboza324-cloud](https://github.com/douglasbarboza324-cloud)">         \<img              alt="GitHub"              title="Meu GitHub"              src="[https://custom-icon-badges.demolab.com/github/stars/douglasbarboza324-cloud?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas](https://custom-icon-badges.demolab.com/github/stars/douglasbarboza324-cloud?color=55960c\&style=for-the-badge\&labelColor=488207\&logo=star\&label=estrelas)"         />     \</a>     \<a href="[https://github.com/douglasbarboza324-cloud?tab=followers](https://github.com/douglasbarboza324-cloud?tab=followers)">         \<img              alt="Seguidores"              title="Me siga no GitHub"              src="[https://custom-icon-badges.demolab.com/github/followers/douglasbarboza324-cloud?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white](https://custom-icon-badges.demolab.com/github/followers/douglasbarboza324-cloud?color=236ad3\&labelColor=1155ba\&style=for-the-badge\&logo=github\&label=Seguidores\&logoColor=white)"         />     \</a> \</p>
 
 ---
 
-### 🌐 Entre em contato
+### 🤖 Linguagens e Tecnologias
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/douglas-valentim-6a616b409](https://www.linkedin.com/in/douglas-valentim-6a616b409)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:douglasvalentimbarboza\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a>   \<a href="[https://github.com/douglasbarboza324-cloud](https://github.com/douglasbarboza324-cloud)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+\<img   align="left"   alt="HTML"   title="HTML"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"  />
+\<img   align="left"   alt="CSS"   title="CSS"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)"  />
+\<img   align="left"   alt="JavaScript"   title="JavaScript"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)"  />
+\<img   align="left"   alt="Git"   title="Git"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)"  />
+\<img   align="left"   alt="GitHub"   title="GitHub"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg)"  />
+\<img   align="left"   alt="VS Code"   title="Visual Studio Code"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg)"  />
+\<img   align="left"   alt="Supabase"   title="Supabase"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg)"  />
+\<img   align="left"   alt="Vercel"   title="Vercel"   width="30px"   style="padding-right: 10px;"   src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg)"  />
 
----
+\<br/> \<br/>
 
-### 🚀 Projetos em destaque
-
-#### 🧠 Mindly — Aplicação de apoio emocional
-
-
-
-O Mindly é um projeto pessoal desenvolvido com o objetivo de oferecer um espaço digital de acolhimento, reflexão e apoio emocional preventivo.
-
-O projeto surgiu durante uma atividade de desenvolvimento na Squadra Digital, quando tive contato com a proposta de aprimorar soluções existentes. Continuei trabalhando na ideia individualmente, buscando transformá-la em uma aplicação funcional.
-
-**Principais funcionalidades:**
-
-- Interface de interação com inteligência artificial.
-- Diferentes estilos de comunicação e acolhimento.
-- Histórico de conversas e sessões.
-- Armazenamento de informações com Supabase.
-- Sistema de autenticação por e-mail.
-- Interação por voz.
-- Identificação de palavras relacionadas a situações de crise e orientação para buscar ajuda.
-
-**Ferramentas utilizadas:**
-
-- Visual Studio Code
-- Git e GitHub
-- Vercel
-- Supabase
-- Ollama
-- APIs de inteligência artificial
-- Codex e Claude
-
-🔗 **Projeto:** [https://projeto-mindly.vercel.app](https://projeto-mindly.vercel.app)
-
-#### 🌱 ColAI — Tecnologia e sustentabilidade
-
-Projeto desenvolvido durante uma jornada educacional promovida pelo ColAI, em parceria com a Gerando Falcões e a Microsoft.
-
-A proposta envolveu a utilização da tecnologia para desenvolver soluções relacionadas à preservação ambiental e ao acesso à água.
-
-**Atividades desenvolvidas:**
-
-- Criação de uma cisterna automatizada no Minecraft Education, voltada à filtragem da água da chuva.
-- Desenvolvimento de uma ideia de robô para auxiliar na limpeza de rios e córregos.
-- Criação de um site utilizando Visual Studio Code para conscientização sobre a poluição da água.
-- Desenvolvimento de uma proposta de consulta à situação da água por estado.
-
-A experiência também proporcionou contato com trabalho em equipe, criatividade, resolução de problemas e apresentação de soluções tecnológicas.
-
-**Destaque:** participação em evento de encerramento da Microsoft, no qual nossa equipe conquistou o primeiro lugar e recebeu notebooks como reconhecimento.
-
-#### 💡 Squadra Digital — New Thinkers
-
-Participação no programa New Thinkers, promovido pela Squadra Digital, com atividades voltadas ao desenvolvimento de soluções tecnológicas.
-
-Durante essa experiência, tive contato com diferentes etapas do desenvolvimento de software:
-
-- Levantamento e análise de requisitos.
-- Desenvolvimento de projetos.
-- Design de interfaces.
-- Qualidade de código e testes.
-- Trabalho colaborativo.
-- Utilização de inteligência artificial como apoio ao desenvolvimento.
-
-Essa experiência contribuiu para ampliar minha visão sobre o processo de criação de software, desde a concepção da ideia até a construção de uma solução.
-
----
-
-### 🛠️ Ferramentas e tecnologias
-
-Tecnologias e ferramentas com as quais tive contato em projetos e atividades de aprendizagem:
-
-**Desenvolvimento Web**
-
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)" width="40" alt="HTML5"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)" width="40" alt="CSS3"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)" width="40" alt="JavaScript"/> \</p>
-
-**Desenvolvimento e ferramentas**
-
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg)" width="40" alt="VS Code"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)" width="40" alt="Git"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg)" width="40" alt="GitHub"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg)" width="40" alt="Vercel"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg)" width="40" alt="Supabase"/> \</p>
-
-**Inteligência Artificial e produtividade**
+### 🧠 Inteligência Artificial e Ferramentas
 
 - OpenAI Codex
 - Claude
@@ -109,54 +32,58 @@ Tecnologias e ferramentas com as quais tive contato em projetos e atividades de 
 
 ---
 
-### 📚 Formação e experiências
+### 🚀 Projetos
 
-- **Fundação Bradesco:** formação complementar em tecnologia.
-- **ColAI — Gerando Falcões e Microsoft:** desenvolvimento de soluções tecnológicas e sustentabilidade.
-- **Squadra Digital — New Thinkers:** desenvolvimento, design, requisitos e qualidade de software.
-- **Projetos independentes:** desenvolvimento e aprimoramento de aplicações, explorando novas ferramentas e tecnologias.
+**Mindly — Aplicação de apoio emocional preventivo**
+
+Desenvolvi o Mindly como projeto pessoal, com o objetivo de criar um espaço digital de acolhimento e reflexão, utilizando inteligência artificial.
+
+- Interação com inteligência artificial.
+- Diferentes estilos de comunicação.
+- Histórico de conversas e sessões.
+- Integração com Supabase.
+- Autenticação por e-mail.
+- Interação por voz.
+- Orientações para situações de crise.
+
+🔗 Projeto: [https://projeto-mindly.vercel.app](https://projeto-mindly.vercel.app)
+
+**ColAI — Tecnologia e sustentabilidade**
+
+Projeto desenvolvido em uma iniciativa da Gerando Falcões em parceria com a Microsoft.
+
+- Criação de uma cisterna automatizada no Minecraft Education.
+- Proposta de robô para auxiliar na limpeza de rios e córregos.
+- Desenvolvimento de site sobre conscientização da poluição da água.
+- Participação em equipe premiada em primeiro lugar no evento de encerramento.
+
+**Squadra Digital — New Thinkers**
+
+Participação em programa de desenvolvimento tecnológico, com experiências em:
+
+- Desenvolvimento de projetos.
+- Design de interfaces.
+- Levantamento de requisitos.
+- Qualidade de código.
+- Trabalho em equipe.
+- Inteligência artificial aplicada ao desenvolvimento.
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 Estatísticas
 
-\<p>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=douglasbarboza324-cloud&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=douglasbarboza324-cloud\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&locale=pt-br)" alt="Estatísticas GitHub"/>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=douglasbarboza324-cloud&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=douglasbarboza324-cloud\&theme=tokyonight\&layout=compact\&custom_title=Tecnologias\&langs_count=8)" alt="Linguagens mais utilizadas"/>
-\</p>
+\<p>     \<img          align="left"          alt="GitHub Stats"          height="200"          style="padding-right: 10px;"          src="[https://github-readme-stats.vercel.app/api?username=douglasbarboza324-cloud&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=douglasbarboza324-cloud\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&locale=pt-br)"      />
 
-\<p>
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=douglasbarboza324-cloud&theme=tokyonight&locale=pt_BR](https://github-readme-streak-stats.herokuapp.com/?user=douglasbarboza324-cloud\&theme=tokyonight\&locale=pt_BR)" alt="Sequência de contribuições"/>
+\<img     align="left"     alt="GitHub Stats"     height="200"     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=douglasbarboza324-cloud&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9](https://github-readme-stats.vercel.app/api/top-langs/?username=douglasbarboza324-cloud\&theme=tokyonight\&layout=compact\&custom_title=Tecnologias\&langs_count=9)"  />
+
 \</p>
 
 ---
 
-### 🎯 Meus objetivos
+### 🎯 Objetivos
 
-Estou em constante desenvolvimento, buscando ampliar meus conhecimentos em programação, desenvolvimento web, inteligência artificial e criação de sistemas.
+Continuar evoluindo na área de tecnologia, aprofundando meus conhecimentos em desenvolvimento de sistemas, aplicações web e inteligência artificial.
 
-Acredito que a tecnologia vai muito além de escrever códigos: é sobre identificar problemas, desenvolver soluções e transformar ideias em algo que realmente faça a diferença.
+Busco oportunidades para aprender, colaborar com equipes e participar da criação de soluções que resolvam problemas reais.
 
-**Sempre aprendendo, construindo e evoluindo!** 🚀
-
----
-
-\<p align="center">
-&#x20; \<i>Obrigado por visitar meu perfil! Fique à vontade para conhecer meus projetos.\</i>
-\</p>
-
-
-<!--
-**douglasbarboza324-cloud/douglasbarboza324-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Sempre aprendendo e construindo novos projetos!** 🚀
