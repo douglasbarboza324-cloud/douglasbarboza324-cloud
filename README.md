@@ -151,4 +151,60 @@ Experiência de aprendizagem e desenvolvimento tecnológico.
 
 ## 📈 Minha atividade
 
-<div align
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=douglasbarboza324-cloud&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es"/>
+
+</div>
+
+🎓 Formação e experiências
+
+Programa
+
+Experiência
+
+Fundação Bradesco
+
+Formação complementar em tecnologia
+
+ColAI
+
+Gerando Falcões e Microsoft
+
+New Thinkers
+
+Squadra Digital
+
+Projetos pessoais
+
+Desenvolvimento de aplicações
+
+🎯 Objetivos
+
+📚 Aprofundar meus conhecimentos em programação.
+
+💻 Desenvolver aplicações e sistemas.
+
+🤖 Explorar novas possibilidades com inteligência artificial.
+
+🚀 Participar de projetos e experiências profissionais.
+
+🤝 Aprender com outras pessoas e contribuir com equipes.
+
+<div align="center">
+
+💬 Vamos construir algo juntos?
+
+Estou sempre aberto a aprender, compartilhar conhecimentos e conhecer novas oportunidades na área de tecnologia.
+
+<a href="https://www.linkedin.com/in/douglas-valentim-6a616b409">
+<img src="https://img.shields.io/badge/Conecte--se%20comigo-LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+Obrigado por visitar meu perfil! 💙
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer"/>
+
+</div>
