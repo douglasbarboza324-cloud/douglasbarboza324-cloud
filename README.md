@@ -114,9 +114,9 @@ Experiência de aprendizagem e desenvolvimento tecnológico.
 
 <div align="center">
 
-### Desenvolvimento Web
+### Linguagens de programação
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
 
 ### Desenvolvimento e produtividade
 
@@ -130,8 +130,6 @@ Experiência de aprendizagem e desenvolvimento tecnológico.
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
 
 </div>
-
----
 
 ## 📊 Estatísticas do GitHub
 
